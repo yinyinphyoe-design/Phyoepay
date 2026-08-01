@@ -1,0 +1,6 @@
+frontend/
+backend/
+electron/
+shared/
+assets/
+package.json
